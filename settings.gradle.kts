@@ -16,9 +16,9 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url = uri("https://androidx.dev/snapshots/builds/8455591/artifacts/repository") }
     }
 }
 
-rootProject.name = "Taller1"
+rootProject.name = "Taller1MovilSamuelTomas"
 include(":app")
+ 
