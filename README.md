@@ -58,9 +58,6 @@ Aplication_Movil/
 Contributions are welcome!  
 Please open issues or submit pull requests to help improve the project.
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
 
 ## 🙋‍♂️ Author
 
